@@ -12,14 +12,14 @@ A simple JEE7 ear was created containing a web and an EJB module. The same ear w
 A remote EJB was called that returned a HashMap containing 100 entries, each entry containing an ArrayList containing 1000 random strings of 25 characters each. In all, the map contains 100100 strings of 25 characters each. Total time was computed for the remote and local EJB calls to complete by taking the difference of current time in milliseconds before and after the call. The test was repeated by calling local EJB instead of the remote one. The local EJB was called using the remote interface within the same ear.
 
 **Remote Call Time**
-Call 1 - 3520 ms
-Call 2 - 2585 ms
-Call 3 - 2468 ms
+* Call 1 - 3520 ms
+* Call 2 - 2585 ms
+* Call 3 - 2468 ms
 
 **Local Call Time**
-Call 1 - 176 ms
-Call 2 - 165 ms
-Call 3 - 168 ms
+* Call 1 - 176 ms
+* Call 2 - 165 ms
+* Call 3 - 168 ms
 
 **Performance Factor**
 (3520 + 2585 + 2468) / (176 + 165 + 168) = 16.84
@@ -32,15 +32,15 @@ I wanted to investigate how much time was actually going into serializing and de
 
 **Remote Call Time**
 
-Call 1 - 1219 ms
-Call 2 - 1075 ms
-Call 3 - 1242 ms
+* Call 1 - 1219 ms
+* Call 2 - 1075 ms
+* Call 3 - 1242 ms
 
 **Local Call Time**
 
-Call 1 - 147 ms
-Call 2 - 122 ms
-Call 3 - 114 ms
+* Call 1 - 147 ms
+* Call 2 - 122 ms
+* Call 3 - 114 ms
 
 **Performance Factor**
 
@@ -54,14 +54,14 @@ Call 3 - 114 ms
 In general one would not have a data structure with 100K+ objects in it, so another test was constructed in which a map contained a single string of 250 characters. Here are the results.
 
 **Remote Call Time**
-Call 1 - 34 ms
-Call 2 - 8 ms
-Call 3 - 10 ms
+* Call 1 - 34 ms
+* Call 2 - 8 ms
+* Call 3 - 10 ms
 
 **Local Call Time**
-Call 1 - 6 ms
-Call 2 - 0 ms
-Call 3 - 1 ms
+* Call 1 - 6 ms
+* Call 2 - 0 ms
+* Call 3 - 1 ms
 
  
 
