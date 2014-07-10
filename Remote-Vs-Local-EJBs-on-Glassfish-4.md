@@ -103,16 +103,20 @@ On the remote host 172.23.1.194, you need to make sure that ORB listener is boun
 
 Now you can inject EJB in your web component just as you would inject a local EJB
 
-`@EJB(name="ejb/MyBean")`
-<br/>
-`private MyName sessionBean;`
+```
+@EJB(name="ejb/MyBean")
+private MyName sessionBean;
+```
 
-The beauty of this approach is that if you need to change remote EJBs to local EJBs, you just need to change the mapping in glassfish-web.xml and nothing else needs to change in the application. Here is how the local EJB entry will look in glassfish-web.xml. Note that this EJB still uses a Remote interface is not a true local bean (one without a remote interface).
+The beauty of this approach is that if you need to change remote EJBs to local EJBs, you just need to change the mapping in glassfish-web.xml and nothing else needs to change in the application. Here is how the local EJB entry will look in glassfish-web.xml. Note that this EJB still uses a Remote interface is not a true local 
+bean (one without a remote interface).
 
+```xml
 <ejb-ref>
    <ejb-ref-name>ejb/MyBean</ejb-ref-name>
    <jndi-name>java:global/remote-1.0-SNAPSHOT/remote2-ejb-1.0-SNAPSHOT/MyNameBean!com.acid.remote2.ejb.MyName</jndi-name>
 </ejb-ref>	
+```
 
 The above declared name is exactly the same as Glassfish 4 server spits out while starting up the application.
 
