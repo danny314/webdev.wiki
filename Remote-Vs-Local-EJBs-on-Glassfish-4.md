@@ -79,23 +79,23 @@ There are a few things that are absolutely necessary to successfully call remote
 Declare ejb-ref in web.xml of the web module
 
 
-
-	<ejb-ref>
-	    <ejb-ref-name>ejb/MyBean</ejb-ref-name>
-	    <ejb-ref-type>Session</ejb-ref-type>
-	    <remote>com.acid.remote2.ejb.MyName</remote>
-	 </ejb-ref>
-
+```xml
+<ejb-ref>
+    <ejb-ref-name>ejb/MyBean</ejb-ref-name>
+    <ejb-ref-type>Session</ejb-ref-type>
+    <remote>com.acid.remote2.ejb.MyName</remote>
+ </ejb-ref>
+```
 
 
 Create glassfish-web.xml file in web module/WEB-INF and add the following entry. The JNDI name will be the same as if you were depoying it locally except that it will be prefixed with **corbaname:iiop:172.23.1.194:3700#** where this prefix contains the host name / IP address and port number of the remote host where the ORB listener is listening for remote EJB clients. 
 
-
+```xml
 <ejb-ref>
    <ejb-ref-name>ejb/MyBean</ejb-ref-name>
    <jndi-name>corbaname:iiop:172.23.1.194:3700#java:global/remote-1.0-SNAPSHOT/remote2-ejb-1.0-SNAPSHOT/MyNameBean!com.acid.remote2.ejb.MyName</jndi-name> 
 </ejb-ref>	
-
+```
 
 In the above corbaname 'MyNameBean' is the concrete implementation of EJB and MyName is the remote interface.
 
@@ -117,4 +117,3 @@ The beauty of this approach is that if you need to change remote EJBs to local E
 The above declared name is exactly the same as Glassfish 4 server spits out while starting up the application.
 
 I could not get the remote lookup to work using programmatic lookup using InitialContext even after specifying remote host and port in InitialContext properties.
-
