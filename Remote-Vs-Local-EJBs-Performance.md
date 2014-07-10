@@ -105,7 +105,7 @@ On the remote host 172.23.1.194, you need to make sure that ORB listener is boun
 
 Now you can inject EJB in your web component just as you would inject a local EJB
 
-```
+```java
 @EJB(name="ejb/MyBean")
 private MyName sessionBean;
 ```
