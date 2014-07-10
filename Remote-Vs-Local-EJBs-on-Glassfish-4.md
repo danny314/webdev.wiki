@@ -1,4 +1,4 @@
-## Remote vs Local EJB
+## Remote vs Local EJB Performance
 I wanted to investigate what is the performance overhead of remote EJBs. I conducted some benchmarks for remote vs local EJBs on Glassfish 4 using JEE7.
 
 ### Environment
