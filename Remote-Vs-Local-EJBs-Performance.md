@@ -22,6 +22,7 @@ A remote EJB was called that returned a HashMap containing 100 entries, each ent
 * Call 3 - 168 ms
 
 **Performance Factor**
+<br/>
 (3520 + 2585 + 2468) / (176 + 165 + 168) = 16.84
 
 
@@ -43,7 +44,7 @@ I wanted to investigate how much time was actually going into serializing and de
 * Call 3 - 114 ms
 
 **Performance Factor**
-
+<br/>
 (1219 + 1075 + 1242) / (147 + 122 + 114) = 9.23
 
 
@@ -66,6 +67,7 @@ In general one would not have a data structure with 100K+ objects in it, so anot
  
 
 **Performance Factor**
+<br/>
 (34 + 8 + 10) / (6 + 0 + 1) = 7.42
 
 
