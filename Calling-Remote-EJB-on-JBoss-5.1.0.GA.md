@@ -37,4 +37,4 @@ Now you can create a class containing the following code to call remote EJB.
 
 * You must have the copy of the remote interface MyRemoteInterface in the package 'com.company.service' in the calling client's classpath. This interface need not have all the methods of the remote interface, just the ones you need will suffice.
 
-* Make sure the JBoss server is advertising the EJB at correct host and port. You can check this by going to **JMX Console** -> **service=Naming**. Look at the **bindAddress** and **Port**. Make sure the bindAddress is a client accessible IP address or host name (and not 127.0.0.1 or localhost). Genrereally the default port is 1099. These are the host name and port values that your client should be using.
+* Make sure that JBoss server is advertising the EJB at correct host and port. You can check this by going to **JMX Console** -> **service=Naming**. Look at the **bindAddress** and **Port**. Make sure the bindAddress is a client accessible IP address or host name (and not 127.0.0.1 or localhost). Genreally the default port is 1099. These are the host and port values that your client should be using.
