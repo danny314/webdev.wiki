@@ -2,16 +2,16 @@
 ```bash
 rabbitmq-plugins enable rabbitmq_management
 ```
+<br/>
+**Start Rabbitmq**
+```bash
+rabbitmq-server &
+```
 
 <br/>
 **Stop Rabbitmq**
 ```bash
 rabbitmqctl stop
-```
-<br/>
-**Start Rabbitmq**
-```bash
-rabbitmq-server &
 ```
 <br/>
 **Create an 'admin' user with password 'admin' that has administrator permissions**
