@@ -35,3 +35,10 @@ rabbitmqadmin declare exchange name=ex01 type=topic durable=true
 ```bash
 rabbitmqadmin declare queue name=q01 durable=true
 ```
+
+<br/>
+**Bind the just created queue and exchange using a routing key**
+<br/>
+```bash
+rabbitmqadmin declare binding source="ex01" destination_type="queue" destination="q01" routing_key="some_string"
+```
