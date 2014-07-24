@@ -1,20 +1,21 @@
 **Enable Management Plugin**
-```
+```bash
 rabbitmq-plugins enable rabbitmq_management
 ```
+
 <br/>
 **Stop Rabbitmq**
-```
+```bash
 rabbitmqctl stop
 ```
 <br/>
 **Start Rabbitmq**
-```
+```bash
 rabbitmq-server &
 ```
 <br/>
 **Create an 'admin' user with password 'admin' that has administrator permissions**
-```
+```bash
 rabbitmqctl add_user admin admin
 rabbitmqctl set_user_tags admin administrator
 rabbitmqctl set_permissions -p / admin ".*" ".*" ".*"
@@ -24,6 +25,13 @@ rabbitmqctl set_permissions -p / admin ".*" ".*" ".*"
 **Create a durable exchange 'ex01' of type 'topic'**
 <br/>
 _Note that this requires **rabbitmqadmin** command which does not come pre-installed. You will have to download it from the management console (http://your_rabbit_host:15672/cli/rabbitmqadmin) and put it on the path_
-```
+```bash
 rabbitmqadmin declare exchange name=ex01 type=topic durable=true
+```
+
+<br/>
+**Create a durable queue 'q01'**
+<br/>
+```bash
+rabbitmqadmin declare queue name=q01 durable=true
 ```
