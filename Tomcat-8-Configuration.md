@@ -2,7 +2,7 @@
 
 By default Tomcat will set up the context root of your war same as the war file name. You may want to change it. If your app is named **myApp.war** and you want to change the context root to **yourApp** then follow the following steps.
 
-1. Create a file called **yourApp.xml** in **\<catalina_home\>/conf/Catalina/localhost**.
+1. Create a file called **yourApp.xml** in **\<CATALINA_HOME\>/conf/Catalina/localhost**.
 2. Paste the following contents into the file and save it.
 
 ```xml
@@ -13,7 +13,7 @@ By default Tomcat will set up the context root of your war same as the war file 
 </Context>
 ```
 
-Changes should take effect immediately but if they don't restart Tomcat. You can now access your app at 
+Changes should take effect immediately but if they don't, restart Tomcat. You can now access your app at 
 ```
 http://localhost:8080/yourApp
 ```
