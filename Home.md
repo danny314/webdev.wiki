@@ -1,1 +1,1 @@
-Welcome to the webdev wiki!
+**Click on the links on right for specific topics in this wiki.**
