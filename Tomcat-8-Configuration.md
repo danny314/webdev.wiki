@@ -12,8 +12,9 @@ By default Tomcat will set up the context root of your war same as the war file 
     <WatchedResource>WEB-INF/web.xml</WatchedResource>
 </Context>
 ```
-
-Changes should take effect immediately but if they don't, restart Tomcat. You can now access your app at 
+_Note that **.war** suffix is not included in the app name specified in docBase._
+<br/><br/>
+Changes should take effect immediately but if they don't, restart Tomcat. You can now access your app at-
 
 ```HTML
 http://localhost:8080/yourApp
