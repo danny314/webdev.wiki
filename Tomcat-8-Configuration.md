@@ -1,8 +1,8 @@
-### How to Set the Context Root of a web application on Tomcat 8.0.9
+### Customizing the context root of a web application on Tomcat 8.0.9
 
 By default Tomcat will set up the context root of your war same as the war file name. You may want to change it. If your app is named **myApp.war** and you want to change the context root to **yourApp** then follow the following steps.
 
-1. Create a file called **yourApp.xml** in **<catalina_home>/conf/Catalina/localhost**.
+1. Create a file called **yourApp.xml** in **\<catalina_home\>/conf/Catalina/localhost**.
 2. Paste the following contents into the file and save it.
 
 ```xml
