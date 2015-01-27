@@ -42,3 +42,10 @@ rabbitmqadmin declare queue name=q01 durable=true
 ```bash
 rabbitmqadmin declare binding source="ex01" destination_type="queue" destination="q01" routing_key="some_string"
 ```
+
+<br/>
+**List all queues on this instance**
+<br/>
+```bash
+ rabbitmqadmin -f long -d 3 list queues
+```
