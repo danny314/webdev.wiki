@@ -44,8 +44,15 @@ rabbitmqadmin declare binding source="ex01" destination_type="queue" destination
 ```
 
 <br/>
-**List all queues on this instance**
+**List all queues (in detail) on this instance**
 <br/>
 ```bash
- rabbitmqadmin -f long -d 3 list queues
+rabbitmqadmin -f long -d 3 list queues
+```
+
+<br/>
+**List all users on this instance**
+<br/>
+```bash
+rabbitmqctl list_users
 ```
